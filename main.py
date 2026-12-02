@@ -8,6 +8,7 @@ if __name__ == "__main__":
     samples = [
         "Привітики",
         "Перевірочка",
+        "Програмування",
     ]
     for sample in samples:
         print(f"'{sample}' -> голосних: {count_vowels(sample)}, ")
